@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>موقعي</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+  <h1>مرحبا 👋</h1>
+  <p>هذا أول موقع لي</p>
+
+  <button onclick="alert('اهلا فيك!')">
+    اضغط هنا
+  </button>
+
+</body>
+</html>
